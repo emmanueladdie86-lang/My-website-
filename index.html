@@ -1,170 +1,105 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MANUEL TEA SHOP in Dunkwa-on-offin. Enjoy quality tea at friendly prices from GH₵10 to GH₵50.">
-  <title>MANUEL TEA SHOP | Good Tea, Good Mood!</title>
-  <style>
-    :root {
-      --green: #176b36;
-      --deep-green: #0b4223;
-      --bright-green: #45a848;
-      --pale-green: #eef8ec;
-      --cream: #fffdf5;
-      --text: #183322;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      color: var(--text);
-      background: var(--cream);
-      line-height: 1.6;
-    }
-    header {
-      background: #fff;
-      padding: 14px 6%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      flex-wrap: wrap;
-      box-shadow: 0 2px 12px #163b1a14;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-    .brand { color: var(--deep-green); font-weight: 900; font-size: 1.55rem; line-height: 1.1; }
-    .brand small { display: block; color: var(--green); font-size: .75rem; font-style: italic; margin-top: 5px; }
-    nav { display: flex; gap: 20px; flex-wrap: wrap; }
-    nav a { text-decoration: none; color: var(--green); font-weight: 700; }
-    nav a:hover { color: var(--bright-green); }
-    .hero {
-      padding: 70px 6%;
-      min-height: 420px;
-      display: grid;
-      grid-template-columns: 1.1fr .9fr;
-      align-items: center;
-      gap: 35px;
-      background: linear-gradient(120deg, #e5f5d9, #f7fff0 60%, #cce9bb);
-    }
-    .eyebrow { color: var(--green); font-weight: 800; text-transform: uppercase; letter-spacing: 2px; }
-    h1 { color: var(--deep-green); font-size: clamp(2.4rem, 6vw, 4.4rem); line-height: 1.08; margin: 12px 0; }
-    .hero p { font-size: 1.2rem; max-width: 560px; }
-    .price-tag {
-      display: inline-block; background: var(--deep-green); color: #fff;
-      padding: 10px 20px; border-radius: 30px; font-weight: 800; margin: 12px 0 20px;
-    }
-    .buttons { display: flex; gap: 12px; flex-wrap: wrap; }
-    .btn {
-      display: inline-block; padding: 12px 20px; border-radius: 9px;
-      background: var(--green); color: white; text-decoration: none; font-weight: 800;
-      border: 2px solid var(--green);
-    }
-    .btn.secondary { background: transparent; color: var(--green); }
-    .hero-art {
-      min-height: 280px; border-radius: 24px; display: grid; place-items: center;
-      background: radial-gradient(circle at 40% 35%, #fff 0 12%, #d6edc9 13% 35%, #75b66b 36% 65%, #276c3c 66%);
-      box-shadow: inset 0 0 35px #0c482b35;
-      font-size: clamp(6rem, 18vw, 10rem);
-    }
-    section { padding: 60px 6%; }
-    .section-title { text-align: center; color: var(--deep-green); font-size: 2.2rem; margin: 0 0 10px; }
-    .section-intro { text-align: center; max-width: 650px; margin: 0 auto 35px; }
-    .about { background: #fff; }
-    .tea-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
-    .tea-card {
-      background: white; border: 1px solid #c8e4c3; border-radius: 16px;
-      padding: 22px 15px; text-align: center; box-shadow: 0 6px 18px #1b5a2610;
-    }
-    .tea-icon { font-size: 3rem; }
-    .tea-card h3 { color: var(--green); margin: 8px 0; }
-    .tea-price { color: var(--deep-green); font-weight: 900; font-size: 1.25rem; }
-    .contact { background: var(--pale-green); }
-    .contact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 850px; margin: 30px auto 0; }
-    .contact-item { background: #fff; border-radius: 12px; padding: 20px; }
-    .contact-item strong { display: block; color: var(--green); margin-bottom: 5px; }
-    .contact-item a { color: var(--deep-green); overflow-wrap: anywhere; }
-    footer { background: var(--deep-green); color: #fff; text-align: center; padding: 25px 6%; }
-    footer p { margin: 5px; }
-    @media (max-width: 850px) {
-      .hero { grid-template-columns: 1fr; text-align: center; }
-      .hero p { margin-left: auto; margin-right: auto; }
-      .buttons { justify-content: center; }
-      .tea-grid { grid-template-columns: repeat(2, 1fr); }
-      .contact-grid { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 480px) {
-      header { justify-content: center; text-align: center; }
-      nav { justify-content: center; gap: 12px; }
-      .tea-grid { grid-template-columns: 1fr; }
-      section { padding: 45px 5%; }
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="brand">🍃 MANUEL TEA SHOP<small>Good Tea… Good Mood!</small></div>
-    <nav aria-label="Main navigation">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#tea">Our Tea</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
+Made with pride in Ghana • Akwaaba to MANUEL COFFEE
+MC MANUEL COFFEEOur Culture. Our Coffee. ☰
+HomeAboutMenu GalleryServicesReviewsContact
+Explore Menu ↗
+A taste of Ghana, in every cup
+Good coffee.
+Good culture.
+Good moments.
+Welcome to MANUEL COFFEE — a warm coffee experience inspired by Ghanaian hospitality, tradition, and the joy of sharing a cup.
 
-  <main>
-    <section class="hero" id="home">
-      <div>
-        <div class="eyebrow">A fresh cup, a happy day</div>
-        <h1>Welcome to<br>MANUEL TEA</h1>
-        <p>Enjoy the rich taste of tea at an affordable price. Find your favorite cup and make every moment refreshing.</p>
-        <div class="price-tag">Tea prices: GH₵10 – GH₵50</div>
-        <div class="buttons">
-          <a class="btn" href="https://wa.me/233533597308?text=Hello%20Manuel%20Tea%20Shop%2C%20I%27d%20like%20to%20ask%20about%20your%20tea.">Order / Ask on WhatsApp</a>
-          <a class="btn secondary" href="#tea">Explore Our Tea</a>
-        </div>
-      </div>
-      <div class="hero-art" role="img" aria-label="A cup of tea with green leaves">🍵</div>
-    </section>
+Discover our menu →Our story
+✦Akwaaba!Welcome to our coffee family.
+MANUEL COFFEEMade for moments that matter
+GHANA
+♡
+COFFEE
+CRAFTED WITH CARE✦INSPIRED BY GHANA✦SERVED WITH HEART✦GOOD MOMENTS, ALWAYS
+A little warmth in every cup.
+Our story
+More than coffee.
+A place to connect.
+MANUEL COFFEE celebrates the simple pleasure of a great cup and the rich spirit of Ghanaian hospitality. We believe coffee brings people together — for conversations, quiet moments, new ideas, and shared memories.
 
-    <section class="about" id="about">
-      <h2 class="section-title">About Us</h2>
-      <p class="section-intro"><strong>MANUEL TEA</strong> is based in Dunkwa-on-offin. We’re here to help you enjoy a good cup of tea at friendly prices. Visit us or contact us to ask about available tea and orders.</p>
-    </section>
+From Denkyira Domenasi, Ghana, we welcome everyone to experience coffee with warmth, care, and a little cultural pride.
 
-    <section id="tea">
-      <h2 class="section-title">Our Tea</h2>
-      <p class="section-intro">A selection of tea ideas and prices. Please contact us to confirm availability and current prices.</p>
-      <div class="tea-grid">
-        <article class="tea-card"><div class="tea-icon">🍃</div><h3>Green Tea</h3><div class="tea-price">GH₵10</div></article>
-        <article class="tea-card"><div class="tea-icon">☕</div><h3>Black Tea</h3><div class="tea-price">GH₵15</div></article>
-        <article class="tea-card"><div class="tea-icon">🌿</div><h3>Herbal Tea</h3><div class="tea-price">GH₵20</div></article>
-        <article class="tea-card"><div class="tea-icon">🍋</div><h3>Lemon Tea</h3><div class="tea-price">GH₵30</div></article>
-        <article class="tea-card"><div class="tea-icon">🥛</div><h3>Milk Tea</h3><div class="tea-price">GH₵45</div></article>
-      </div>
-    </section>
+Come say hello →
+Sip something special
+Our coffee menu
+Explore the classics and find your next favourite cup.
 
-    <section class="contact" id="contact">
-      <h2 class="section-title">Visit or Contact Us</h2>
-      <p class="section-intro">Have a question or want to place an order? Reach out to MANUEL TEA SHOP.</p>
-      <div class="contact-grid">
-        <div class="contact-item"><strong>📍 Location</strong>Dunkwa-on-offin</div>
-        <div class="contact-item"><strong>🏠 Address</strong>CV -45-682</div>
-        <div class="contact-item"><strong>📞 Phone / WhatsApp</strong><a href="https://wa.me/233533597308">+233-533-597-308 — Chat on WhatsApp</a></div>
-        <div class="contact-item"><strong>✉️ Email</strong><a href="mailto:manuelblanckson@gmail.com">manuelblanckson@gmail.com</a></div>
-      </div>
-    </section>
-  </main>
+Classic
+Americano
+Rich espresso softened with hot water.
 
-  <footer>
-    <p><strong>MANUEL TEA SHOP</strong> — Good Tea… Good Mood!</p>
-    <p>Dunkwa-on-offin · CV -45-682 · Tea prices GH₵10–GH₵50</p>
-    <p>© <span id="year"></span> MANUEL TEA SHOP. All rights reserved.</p>
-  </footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
-</body>
-    </html>
+Ask for price↗
+Creamy
+Cappuccino
+Espresso, steamed milk, and soft foam.
 
+Ask for price↗
+Smooth
+Café Latte
+A smooth espresso with silky milk.
+
+Ask for price↗
+Bold
+Espresso
+A small cup with a deep coffee flavour.
+
+Ask for price↗
+Menu items and prices can be updated to match your shop's offerings.
+
+The Ghanaian spirit
+Every cup tells
+a story.
+Hospitality, connection, and culture — shared one cup at a time.
+
+See our gallery →
+A peek inside
+Moments at MANUEL COFFEE
+Replace these sample photos with your own seven business photos.
+
+Gallery photo 101 Gallery photo 202 Gallery photo 303 Gallery photo 404 Gallery photo 505 Gallery photo 606 Gallery photo 707
+Here for your coffee moments
+Made for every occasion
+☕
+Coffee & Refreshments
+Enjoy a delicious cup and a welcoming atmosphere.
+
+♡
+Warm Hospitality
+A friendly place to pause, connect, and enjoy the moment.
+
+✦
+Special Requests
+Contact us to ask about events, group visits, or other services.
+
+Kind words
+Good coffee is better
+when shared.
+We'd love to hear about your experience at MANUEL COFFEE.
+
+Share your feedback ↗
+Come visit us
+Your next cup
+is waiting.
+Questions, menu enquiries, or just want to say hello? Reach out to MANUEL COFFEE.
+
+☎Call us+233 533 597 308 ✉Emailmanuelblanckson@gmail.com
+⌖Find usDenkyira Domenasi, Ghana
+Chat on WhatsApp ↗
+MC
+MANUEL COFFEE
+Our Culture. Our Coffee.
+
+📍
+Denkyira Domenasi, Ghana
+Add your exact Google Maps link here
+Please contact us for current opening hours.
+MCMANUEL COFFEEOur Culture. Our Coffee.
+Made with warmth in Ghana. © MANUEL COFFEE.
+
+HomeAboutMenuContact
+☏ ↑
+×Gallery enlarged photo
